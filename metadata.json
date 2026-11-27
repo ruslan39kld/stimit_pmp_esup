@@ -1,0 +1,6 @@
+{
+  "name": "ProjectPro",
+  "description": "Профессиональная система управления строительным проектом уровня PMP на основе графика строительства больницы",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
