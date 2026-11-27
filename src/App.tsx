@@ -152,7 +152,7 @@ import {
 import type { TaskRecommendation } from './utils/recommendationsEngine';
 import { getAllowedModulesForRole, getHomeModuleForRole } from './utils/roleAccess';
 
-const DATA_URL = '/assets/aistudio/project-data__3__3509e6dc.json';
+const DATA_URL = './assets/aistudio/project-data__3__3509e6dc.json';
 
 interface NavItem {
   id: ModuleId;
